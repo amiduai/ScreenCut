@@ -1,0 +1,8 @@
+.DS_Store
+app/.build/
+app/dist/
+*.zip
+*.dmg
+*.mp4
+*.mov
+.memsearch/
